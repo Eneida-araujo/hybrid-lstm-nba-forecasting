@@ -540,9 +540,6 @@ hybrid-lstm-nba-forecasting/
 ├── README.md
 └── metodologia.md
 ```
-
-Observação: a pasta `report/` na raiz do projeto deve ser removida, pois a estrutura correta utiliza `src/reports/`.
-
 ---
 
 ## Reprodutibilidade
